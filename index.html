@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Lalithendra Kasula - Data Engineer and Data Analyst.">
+    <title>Lalithendra Kasula | Data Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ── NAV ── -->
+    <nav class="navbar" id="navbar">
+        <a class="logo" href="#home">LK<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="mailto:kasulalalithendra@gmail.com" class="nav-cta">Hire Me</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="home" class="hero">
+        <!-- Noise SVG texture -->
+        <svg class="noise" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+            <filter id="noise">
+                <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" />
+                <feColorMatrix type="saturate" values="0" />
+            </filter>
+            <rect width="100%" height="100%" filter="url(#noise)" opacity="0.04" />
+        </svg>
+
+        <div class="hero-content">
+            <div class="hero-eyebrow reveal-up" style="--d:0ms">
+                <span class="dot-pulse"></span>
+                Available for Projects
+            </div>
+            <h1 class="hero-title">
+                <span class="reveal-up" style="--d:80ms">Turning raw data</span>
+                <span class="reveal-up italic" style="--d:160ms">into decisions.</span>
+            </h1>
+            <p class="hero-sub reveal-up" style="--d:260ms">
+                Data Engineer &amp; Analyst — I architect scalable pipelines and craft pixel-precise dashboards that
+                move businesses forward.
+            </p>
+            <div class="hero-actions reveal-up" style="--d:360ms">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-ghost">Let's Talk</a>
+            </div>
+        </div>
+
+        <div class="hero-visual reveal-up" style="--d:200ms">
+            <div class="vis-card vc1">
+                <div class="vc-label">Revenue Growth</div>
+                <div class="bar-chart">
+                    <div class="bar" style="--h:42%"><span>Q1</span></div>
+                    <div class="bar" style="--h:61%"><span>Q2</span></div>
+                    <div class="bar" style="--h:38%"><span>Q3</span></div>
+                    <div class="bar" style="--h:85%"><span>Q4</span></div>
+                    <div class="bar active" style="--h:100%"><span>Now</span></div>
+                </div>
+            </div>
+            <div class="vis-card vc2">
+                <div class="vc-label">Pipeline Health</div>
+                <div class="spark-row">
+                    <div class="spark-label">Ingest</div>
+                    <div class="spark-bar">
+                        <div class="spark-fill" style="--w:92%"></div>
+                    </div>
+                    <div class="spark-num">92%</div>
+                </div>
+                <div class="spark-row">
+                    <div class="spark-label">Transform</div>
+                    <div class="spark-bar">
+                        <div class="spark-fill" style="--w:78%"></div>
+                    </div>
+                    <div class="spark-num">78%</div>
+                </div>
+                <div class="spark-row">
+                    <div class="spark-label">Load</div>
+                    <div class="spark-bar">
+                        <div class="spark-fill" style="--w:88%"></div>
+                    </div>
+                    <div class="spark-num">88%</div>
+                </div>
+            </div>
+            <div class="vis-card vc3">
+                <div class="donut-wrap">
+                    <svg viewBox="0 0 64 64" class="donut-svg">
+                        <circle cx="32" cy="32" r="28" fill="none" stroke="var(--surface-2)" stroke-width="8" />
+                        <circle cx="32" cy="32" r="28" fill="none" stroke="var(--accent)" stroke-width="8"
+                            stroke-dasharray="158" stroke-dashoffset="22" stroke-linecap="round"
+                            transform="rotate(-90 32 32)" />
+                    </svg>
+                    <span class="donut-val">86%</span>
+                </div>
+                <div class="vc-label" style="margin-top:.8rem;">KPI Score</div>
+            </div>
+        </div>
+
+        <!-- Floating accent shapes -->
+        <div class="hero-accent a1"></div>
+        <div class="hero-accent a2"></div>
+        <div class="hero-accent a3"></div>
+    </section>
+
+    <!-- ── MARQUEE ── -->
+    <div class="marquee-track" aria-hidden="true">
+        <div class="marquee-inner">
+            <span>Tableau</span><span class="sep">✦</span>
+            <span>Power BI</span><span class="sep">✦</span>
+            <span>Python</span><span class="sep">✦</span>
+            <span>SQL</span><span class="sep">✦</span>
+            <span>Pandas</span><span class="sep">✦</span>
+            <span>ETL Pipelines</span><span class="sep">✦</span>
+            <span>PostgreSQL</span><span class="sep">✦</span>
+            <span>EDA</span><span class="sep">✦</span>
+            <span>KPI Design</span><span class="sep">✦</span>
+            <span>Segmentation</span><span class="sep">✦</span>
+            <!-- duplicate for seamless loop -->
+            <span>Tableau</span><span class="sep">✦</span>
+            <span>Power BI</span><span class="sep">✦</span>
+            <span>Python</span><span class="sep">✦</span>
+            <span>SQL</span><span class="sep">✦</span>
+            <span>Pandas</span><span class="sep">✦</span>
+            <span>ETL Pipelines</span><span class="sep">✦</span>
+            <span>PostgreSQL</span><span class="sep">✦</span>
+            <span>EDA</span><span class="sep">✦</span>
+            <span>KPI Design</span><span class="sep">✦</span>
+            <span>Segmentation</span><span class="sep">✦</span>
+        </div>
+    </div>
+
+    <!-- ── ABOUT ── -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-tag reveal-up" style="--d:0ms">About Me</div>
+
+            <div class="about-grid">
+                <div class="about-text reveal-up" style="--d:80ms">
+                    <h2 class="section-heading">
+                        Data is only as valuable as the <em>insight</em> you extract from it.
+                    </h2>
+                    <p>I am a highly detail-oriented <strong>Data Engineer and Data Analyst</strong> dedicated to
+                        unlocking the true value of data. I specialize in the complete data lifecycle — from designing
+                        robust ETL pipelines and cleaning unstructured datasets, to engineering interactive,
+                        high-performance dashboards in Tableau and Power BI.</p>
+                    <p>My mission is to deliver comprehensive data architectures that empower businesses to make
+                        confident, data-driven decisions.</p>
+                </div>
+
+                <div class="about-aside reveal-up" style="--d:180ms">
+                    <div class="edu-card">
+                        <div class="edu-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                            </svg>
+                        </div>
+                        <div>
+                            <div class="edu-degree">B.Tech in Artificial Intelligence</div>
+                            <div class="edu-school">Newton School of Technology, Rishihood University</div>
+                            <div class="edu-meta">
+                                <span>2024 – 2028</span>
+                                <span class="pill">GPA 8.0 / 10</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <div class="stat-num" data-target="3">0</div>
+                            <div class="stat-lbl">Dashboards Built</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" data-target="5">0</div>
+                            <div class="stat-lbl">Tools Mastered</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-num" data-target="100">0</div>
+                            <div class="stat-lbl">% Commitment</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SKILLS ── -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <div class="section-tag reveal-up" style="--d:0ms">Technical Expertise</div>
+            <h2 class="section-heading centered reveal-up" style="--d:80ms">The complete data stack,<br><em>end to
+                    end.</em></h2>
+
+            <div class="skills-bento reveal-up" style="--d:160ms">
+
+                <div class="bento-card bento-wide highlight-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+                    </div>
+                    <div class="bento-title">Analytics & Visualization</div>
+                    <div class="bento-tags">
+                        <span>Tableau</span><span>Power BI</span><span>Google Sheets</span><span>Excel</span><span>Pivot
+                            Tables</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+                    </div>
+                    <div class="bento-title">Data Processing</div>
+                    <div class="bento-tags">
+                        <span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>SQL</span><span>PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="bento-card">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c3-4 6-12 9-12s6 8 9 12"/></svg>
+                    </div>
+                    <div class="bento-title">Statistical Methods</div>
+                    <div class="bento-tags">
+                        <span>Descriptive
+                            Analytics</span><span>EDA</span><span>ANOVA</span><span>Chi-Square</span><span>KPI
+                            Design</span><span>Segmentation</span>
+                    </div>
+                </div>
+
+                <div class="bento-card bento-wide">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                    </div>
+                    <div class="bento-title">Data Engineering</div>
+                    <div class="bento-tags">
+                        <span>Data Cleaning</span><span>Deduplication</span><span>Feature
+                            Engineering</span><span>Pipeline Design</span>
+                    </div>
+                </div>
+
+                <div class="bento-card bento-full">
+                    <div class="bento-icon">
+                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                    </div>
+                    <div class="bento-title">Additional Tools</div>
+                    <div class="bento-tags">
+                        <span>Git & GitHub</span><span>Postman</span><span>Figma</span><span>React</span><span>REST
+                            APIs</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <div class="section-tag reveal-up" style="--d:0ms">Selected Work</div>
+            <h2 class="section-heading reveal-up" style="--d:80ms">Dashboards &amp;<br><em>Analytics.</em></h2>
+
+            <div class="projects-list">
+
+                <article class="project-item reveal-up" style="--d:120ms"
+                    onclick="window.open('https://github.com/Lalith0024/SectionC_Group16_Hotel_Analysis', '_blank')">
+                    <div class="proj-meta">
+                        <span class="proj-num">01</span>
+                        <span class="proj-type">Business Intelligence</span>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-title">Hotel Booking &amp; Cancellation Intelligence</h3>
+                        <p class="proj-desc">A dynamic, multi-year Tableau dashboard analyzing hotel revenue, booking
+                            patterns, and cancellation risk drivers. Deep-dive insights into market segments, lead-time
+                            impacts, and seasonal trends.</p>
+                        <div class="proj-tags"><span>Tableau</span><span>Data Cleaning</span><span>Trend Analysis</span>
+                        </div>
+                    </div>
+                    <div class="proj-img-wrap">
+                        <img src="assets/images/hotel_dashboard.png" alt="Hotel Booking Dashboard" loading="lazy">
+                        <div class="proj-img-overlay">
+                            <span>View on GitHub →</span>
+                        </div>
+                    </div>
+                    <div class="proj-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </div>
+                </article>
+
+                <article class="project-item reveal-up" style="--d:200ms"
+                    onclick="window.open('https://github.com/Lalith0024/Section_C_Group_11_Bank_Marketing_Dataset', '_blank')">
+                    <div class="proj-meta">
+                        <span class="proj-num">02</span>
+                        <span class="proj-type">Financial Analytics</span>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-title">Global Sales &amp; Profitability Analysis</h3>
+                        <p class="proj-desc">An interactive BI dashboard delivering geographical and segmental analysis
+                            of sales performance. Uncovers loss-making products and dynamically models the financial
+                            impact of discounting strategies.</p>
+                        <div class="proj-tags"><span>Tableau</span><span>Geospatial Analysis</span><span>Financial
+                                Metrics</span></div>
+                    </div>
+                    <div class="proj-img-wrap">
+                        <img src="assets/images/sales_dashboard.png" alt="Sales Dashboard" loading="lazy">
+                        <div class="proj-img-overlay">
+                            <span>View on GitHub →</span>
+                        </div>
+                    </div>
+                    <div class="proj-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </div>
+                </article>
+
+                <article class="project-item reveal-up" style="--d:280ms">
+                    <div class="proj-meta">
+                        <span class="proj-num">03</span>
+                        <span class="proj-type">Marketing Analytics</span>
+                    </div>
+                    <div class="proj-body">
+                        <h3 class="proj-title">Demographic Customer Profiling</h3>
+                        <p class="proj-desc">A highly granular analytical dashboard designed to segment customer bases
+                            for targeted campaigns. Visualizes behavioral and demographic overlaps to optimize marketing
+                            spend.</p>
+                        <div class="proj-tags"><span>Google Sheets</span><span>Data
+                                Visualization</span><span>Segmentation</span></div>
+                    </div>
+                    <div class="proj-img-wrap">
+                        <img src="assets/images/customer_dashboard.png" alt="Customer Dashboard" loading="lazy">
+                        <div class="proj-img-overlay">
+                            <span>Coming Soon</span>
+                        </div>
+                    </div>
+                    <div class="proj-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="7" y1="17" x2="17" y2="7" />
+                            <polyline points="7 7 17 7 17 17" />
+                        </svg>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-inner reveal-up" style="--d:0ms">
+                <div class="section-tag">Get In Touch</div>
+                <h2 class="section-heading">
+                    Have data that needs a story?<br>
+                    <em>Let's talk.</em>
+                </h2>
+                <p class="contact-sub">I'm open to freelance projects, collaborations, and full-time opportunities.</p>
+
+                <div class="contact-cards">
+                    <a href="mailto:kasulalalithendra@gmail.com" class="c-card">
+                        <div class="c-card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                        </div>
+                        <div class="c-card-text">
+                            <div class="c-card-label">Email</div>
+                            <div class="c-card-val">kasulalalithendra@gmail.com</div>
+                        </div>
+                        <div class="c-card-arrow">→</div>
+                    </a>
+                    <a href="tel:9966965379" class="c-card">
+                        <div class="c-card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="c-card-text">
+                            <div class="c-card-label">Phone</div>
+                            <div class="c-card-val">+91 9966965379</div>
+                        </div>
+                        <div class="c-card-arrow">→</div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-logo">LK<span>.</span></div>
+            <p class="footer-copy">© 2026 Lalithendra Kasula. Built with intention.</p>
+            <div class="footer-links">
+                <a href="https://github.com/Lalith0024" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
