@@ -1,6 +1,6 @@
 # Lalithendra Kasula - Data Engineering & Analytics Portfolio
 
-Live Portfolio: [https://Lalith0024.github.io/portfolio-data_analyst_enginner/](https://Lalith0024.github.io/portfolio-data_analyst_enginner/) 
+Live Portfolio: [https://Lalith0024.github.io/portfolio-data_analyst_enginner/](https://lalith0024.github.io/portfolio-data-analyst-engineer/) 
 This is my professional Data Engineering & Analytics portfolio, custom-built as a high-performance static website using vanilla HTML, CSS, and JavaScript. It serves as a central hub to present my case studies, showcasing my complete data lifecycle capabilities—from building robust ETL pipelines and cleaning unstructured datasets, to engineering interactive business intelligence dashboards.
 
 ## Portfolio Projects
